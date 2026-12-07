@@ -538,13 +538,14 @@ def achievements(P: dict, v: str) -> Doc:
             f'<rect x="{x + .5}" y="{y + .5}" width="{cw_ - 1}" height="{ch - 1}" rx="18" fill="none" stroke="{LINE}" stroke-opacity=".8"/>'
         )
         big = it["big"]
+        bsz = 40 if len(big) <= 4 else 34  # una cifra larga (27,369) en la tarjeta apilada pisaría la etiqueta
         if stacked:
             d.add(
                 glyph(it["icon"], x + 34, y + 31, c, 2.2, 0.7),
                 d.t(x + 54, y + 36, it["label"], 14, 700, TX),
-                d.t(x + cw_ - 22, y + 70, big, 40, 700, c, anchor="end"),
+                d.t(x + cw_ - 22, y + 72, big, bsz, 700, c, anchor="end"),
             )
-            lines = wrap(it["detail"], 13, cw_ - 24 - tw(big, 40) - 40)
+            lines = wrap(it["detail"], 13, cw_ - 24 - tw(big, bsz) - 40)
             assert tw(it["label"], 14) + 54 < cw_ - 20, it
             ty = y + 64
         else:
@@ -559,6 +560,51 @@ def achievements(P: dict, v: str) -> Doc:
         assert len(lines) <= 2, f"el detalle de «{it['label']}» ocupa {len(lines)} líneas"
         for j, ln in enumerate(lines):
             d.add(d.t(x + 26 if not stacked else x + 24, ty + 18 * j, ln, 13, 400, DIM, sans=True))
+    return d
+
+
+EXP = {
+    "d": dict(pad=30, title=16, body=13, lh=19),
+    "t": dict(pad=26, title=15, body=13, lh=19),
+    "m": dict(pad=20, title=13, body=12.5, lh=18),
+}
+
+
+def experience(P: dict, v: str) -> Doc:
+    """Una tarjeta con las experiencias en filas: cargo, organización y periodo, y viñetas. Alto calculado."""
+    items = P["experience"]
+    c_ = EXP[v]
+    w, pad, ts, bs, lh = WIDTH[v], c_["pad"], c_["title"], c_["body"], c_["lh"]
+    inner = w - 2 * pad - 14  # ancho de una viñeta: descuenta la sangría de 14 px
+    rows, y = [], 0
+    for it in items:
+        assert tw(it["role"], ts) < w - 2 * pad - 6, f"el cargo «{it['role']}» no cabe"
+        wrapped = [wrap(b, bs, inner) for b in it["bullets"]]
+        meta = f"{it['org']}  |  {it['period']}"
+        meta_lines = [meta] if tws(meta, bs) < w - 2 * pad - 6 else [it["org"], it["period"]]
+        rh = 22 + ts + 8 + bs + 12 + (len(meta_lines) - 1) * (bs + 5) + sum(len(ls_) * lh + 6 for ls_ in wrapped) + 14
+        rows.append((it, wrapped, y, rh, meta_lines))
+        y += rh
+    h = int(y + 4)
+    d = Doc(w, h, "Experience", "Experience: " + "; ".join(f"{i['role']}, {i['org']} ({i['period']})" for i in items))
+    card_bg(d, w, h, rx=18, grid=False)
+    d.defs.append(f'<clipPath id="ce"><rect width="{w}" height="{h}" rx="18"/></clipPath>')
+    for k, (it, wrapped, ry, rh, meta_lines) in enumerate(rows):
+        acc = it["accent"]
+        d.add(f'<g clip-path="url(#ce)"><rect x="0" y="{n(ry + 2)}" width="5" height="{n(rh - 4 if k < len(rows) - 1 else rh - 2)}" fill="{acc}"/></g>')
+        if k:
+            d.add(f'<rect x="{pad}" y="{n(ry)}" width="{w - 2 * pad}" height="1" fill="{LINE}" fill-opacity=".7"/>')
+        ty = ry + 22 + ts
+        d.add(d.t(pad, ty, it["role"], ts, 700, TX))
+        for j, ml in enumerate(meta_lines):
+            d.add(d.t(pad, ty + 8 + bs + 2 + j * (bs + 5), ml, bs, 400, acc, sans=True))
+        by = ty + 8 + bs + 12 + (len(meta_lines) - 1) * (bs + 5) + 16
+        for ls_ in wrapped:
+            d.add(f'<circle cx="{pad + 3}" cy="{n(by - bs * 0.32)}" r="2" fill="{acc}" fill-opacity=".85"/>')
+            for j, ln in enumerate(ls_):
+                d.add(d.t(pad + 14, by + j * lh, ln, bs, 400, "#c4d1ea", sans=True))
+            by += len(ls_) * lh + 6
+    card_border(d, w, h, 18)
     return d
 
 
@@ -771,7 +817,12 @@ def readme(P: dict, R: dict) -> str:
     a("")
     a(f"<sub>{ach['certs_en']}</sub>  ")
     a(f"<sub><i>{ach['certs_es']}</i></sub>\n")
-    a(sec(3, "Selected work"))
+    a(sec(3, "Experience"))
+    a("")
+    a(pic("experience", "Experience: " + "; ".join(f"{e['role']}, {e['org']} ({e['period']})" for e in P["experience"])))
+    a("")
+    a(f"<sub><i>{P['experience_note']['es']}</i></sub>\n")
+    a(sec(4, "Selected work"))
     a("")
     a(
         " ".join(
@@ -780,15 +831,15 @@ def readme(P: dict, R: dict) -> str:
         )
         + "\n"
     )
-    a(sec(4, "Toolbox"))
+    a(sec(5, "Toolbox"))
     a("")
     a(pic("skills", "Toolbox: " + "; ".join(f"{g['group']}: {', '.join(i['label'] for i in g['items'])}" for g in P["skills"])))
     a("")
-    a(sec(5, "Public repositories"))
+    a(sec(6, "Public repositories"))
     a("")
     a(pic("stats", f"{n_repos} original public repositories, by language: " + ", ".join(f"{k} {v}" for k, v in top)))
     a("")
-    a(sec(6, "Contact"))
+    a(sec(7, "Contact"))
     a("")
     a(
         " ".join(
@@ -811,11 +862,12 @@ def main() -> None:
     ASSETS.mkdir(exist_ok=True)
     for old in ASSETS.glob("*.svg"):
         old.unlink()
-    labels = ["Featured project", "Highlights", "Selected work", "Toolbox", "Public repositories", "Contact"]
+    labels = ["Featured project", "Highlights", "Experience", "Selected work", "Toolbox", "Public repositories", "Contact"]
     for v in VARIANTS:
         write(f"hero-{v}.svg", hero(P, v))
         write(f"pipeline-{v}.svg", pipeline(P, v))
         write(f"achievements-{v}.svg", achievements(P, v))
+        write(f"experience-{v}.svg", experience(P, v))
         write(f"skills-{v}.svg", skills(P, v))
         write(f"stats-{v}.svg", stats(P, R, v))
         for i, label in enumerate(labels, 1):

@@ -8,10 +8,10 @@
 name = "Daniel Flores"
 affiliation = "Computer Science · Escuela Politécnica Nacional · Quito"
 tag_short = "Computer Science · EPN · Quito"
-tagline_en = "I build data pipelines and applied ML — from raw web data to structured insight."
-tagline_es = "Construyo pipelines de datos y ML aplicado: de datos crudos de la web a información estructurada."
+tagline_en = "I collect messy data, clean it and turn it into tools that people can use."
+tagline_es = "Recojo datos desordenados, los limpio y los convierto en herramientas que la gente puede usar."
 # Líneas que se tipean y rotan en la cabecera (≤ 25 caracteres: caben en móvil).
-phrases = ["Data pipelines", "Embeddings & NLP", "Python · MongoDB · Docker", "Competitive programming"]
+phrases = ["Data pipelines", "Embeddings & NLP", "Python · MongoDB · Docker", "Location analytics"]
 open_en = "Open to internships and projects"
 open_es = "Disponible para pasantías y proyectos"
 location = "Quito, Ecuador"
@@ -24,8 +24,8 @@ website = "https://danielife05.github.io/"
 [pipeline]
 code = "PIIF-24-05"
 page = "https://adalab.epn.edu.ec/proyectos/ofertas-laborales-piif-24-05/"
-caption_en = "Ongoing team project at Laboratorio ADA, EPN: job offers flow through a medallion pipeline toward a labor-market observatory. I work on architecture, deployment and pipeline workflows."
-caption_es = "Proyecto de equipo en curso del Laboratorio ADA (EPN): las ofertas laborales pasan por un pipeline medallón hacia un observatorio del mercado laboral. Mi parte: arquitectura, despliegue y flujos del pipeline."
+caption_en = "Ongoing team project at Laboratorio ADA, EPN: job offers flow through a medallion pipeline toward a labor-market observatory. I am the main developer of the service that collects the offers from four portals; adding a portal takes a configuration file, not new code."
+caption_es = "Proyecto de equipo en curso del Laboratorio ADA (EPN): las ofertas laborales pasan por un pipeline medallón hacia un observatorio del mercado laboral. Soy el desarrollador principal del servicio que recoge las ofertas de cuatro portales; agregar un portal requiere un archivo de configuración, no código nuevo."
 footer_left = "Medallion architecture"
 footer_right = "Team project · Lab ADA, EPN"
 
@@ -64,44 +64,114 @@ certs_en = "Certifications: Oracle Certified Foundations Associate · Cisco Pyth
 certs_es = "Certificaciones: Oracle Foundations Associate · Python Essentials 1 y 2 (Cisco) · IA generativa en AWS · inglés B1"
 
 [[achievements.items]]
-big = "#48"
-label = "IEEEXtreme 19.0"
-detail = "worldwide, as a team · 3rd in Ecuador"
-accent = "#ffc83d"
-icon = "trophy"
-
-[[achievements.items]]
-big = "1st"
-label = "CyberMinds CTF 2025"
-detail = "within EPN"
-accent = "#38bdf8"
-icon = "flag"
-
-[[achievements.items]]
 big = "~40%"
 label = "Less manual work"
 detail = "MINTEL · Power Automate"
 accent = "#4ade80"
 icon = "bolt"
 
+[[achievements.items]]
+big = "168"
+label = "Degree programmes"
+detail = "Job-market viewer shown to United Nations representatives"
+accent = "#ffc83d"
+icon = "globe"
+
+[[achievements.items]]
+big = "27,369"
+label = "Survey respondents"
+detail = "Official INEC survey data"
+accent = "#38bdf8"
+icon = "database"
+
+# Experiencia (del CV): cargo, organización, periodo y viñetas. Sin notas, cursos ni teléfono.
+[experience_note]
+es = "Experiencia: cofundador y desarrollador en Espandor (analítica de ubicación); consultor y desarrollador web en Eneco Solutions; pasante de infraestructura digital en el Ministerio de Telecomunicaciones (MINTEL)."
+
+[[experience]]
+role = "Co-founder and Software Developer"
+org = "Espandor"
+period = "Mar 2026 – Present"
+accent = "#4ade80"
+bullets = [
+  "Platform that helps businesses decide where to open: it scores city areas from 0 to 100.",
+  "Python pipelines that bring census data, OpenStreetMap and rental listings together in one PostgreSQL database.",
+  "API (FastAPI) and interactive web map (Next.js, React), built in a small team.",
+]
+
+[[experience]]
+role = "Web Consultant and Developer"
+org = "Eneco Solutions"
+period = "Feb 2026 – Jun 2026"
+accent = "#38bdf8"
+bullets = [
+  "Rebuilt and deployed a business web platform, working directly with the CEO.",
+]
+
+[[experience]]
+role = "Digital Infrastructure Intern"
+org = "Ministry of Telecommunications (MINTEL)"
+period = "Jul 2025 – Oct 2025"
+accent = "#ffc83d"
+bullets = [
+  "Cut the time spent on manual task follow-up by about 40% by automating it with Power Automate.",
+  "Helped define the requirements for modernising the ministry's data infrastructure and moving it to the cloud.",
+]
+
 # Tarjetas de proyecto: cada una enlaza a su repo público o a la página pública del proyecto.
 [[projects]]
 tag = "PIIF-24-05 · LAB ADA · ONGOING"
 title = "Labor-market observatory"
-desc = "Pipeline that turns scraped job offers into skills insight for EPN careers."
+desc = "Collects job offers from four portals and turns them into skills insight for EPN careers."
 chips = ["Python", "MongoDB", "Docker"]
 url = "https://adalab.epn.edu.ec/proyectos/ofertas-laborales-piif-24-05/"
 link = "details"
 accent = "multi"
 
 [[projects]]
+tag = "STARTUP · CO-FOUNDER · ONGOING"
+title = "Espandor"
+desc = "Scores city areas from 0 to 100 to help businesses decide where to open."
+chips = ["FastAPI", "Next.js", "PostgreSQL"]
+url = "https://espandor.com"
+link = "live site"
+accent = "#4ade80"
+
+[[projects]]
+tag = "NASA SPACE APPS 2026 · TEAM"
+title = "Copernix"
+desc = "Sky viewer on NASA SPHEREx images. I built the landing page, viewer parts and CI."
+chips = ["React", "TypeScript", "GitHub Actions"]
+url = "https://demo.copernix.workers.dev"
+link = "live demo"
+accent = "#a78bfa"
+
+[[projects]]
+tag = "WEB · LAB ADA"
+title = "ADA Lab website"
+desc = "Main developer. Every change is tested and live in about two minutes."
+chips = ["Astro", "Docker", "GitLab CI"]
+url = "https://adalab.epn.edu.ec/"
+link = "live site"
+accent = "#e0893a"
+
+[[projects]]
 tag = "DATA ANALYSIS · INEC"
 title = "Graduate underemployment"
-desc = "Where underemployment concentrates among degree holders: weighted INEC ENEMDU analysis."
+desc = "Where graduates most often end up in inadequate jobs: weighted INEC ENEMDU analysis."
 chips = ["pandas", "Jupyter", "matplotlib"]
 url = "https://github.com/danielife05/analista-datos-enemdu"
 link = "github"
 accent = "#38bdf8"
+
+[[projects]]
+tag = "SEARCH · SCIENTIFIC PAPERS"
+title = "IR26A"
+desc = "Semantic search over arXiv abstracts with re-ranking; every answer cites its sources."
+chips = ["arXiv", "embeddings", "re-ranking"]
+url = "https://ir26a.vercel.app"
+link = "live site"
+accent = "#ffc83d"
 
 [[projects]]
 tag = "TEAM PROJECT · FULL STACK"
@@ -113,31 +183,13 @@ link = "github"
 accent = "#4ade80"
 
 [[projects]]
-tag = "NLP · GROUP PROJECT"
-title = "POS tagger · HMM"
-desc = "Part-of-speech tagger with Hidden Markov Models and Viterbi, trained on the Brown corpus."
-chips = ["HMM", "Viterbi", "NLP"]
-url = "https://github.com/danielife05/pos-tagger-hmm-brown-corpus"
-link = "github"
-accent = "#a78bfa"
-
-[[projects]]
 tag = "SYSTEMS · C"
 title = "Concurrent FTP client"
-desc = "FTP client in C with parallel transfers (pthreads) and resumable downloads."
+desc = "Transfers several files at once with POSIX threads and resumes interrupted downloads."
 chips = ["C", "pthreads", "Linux"]
 url = "https://github.com/danielife05/FLoresD-clienteFTP"
 link = "github"
-accent = "#ffc83d"
-
-[[projects]]
-tag = "WEB · LAB ADA"
-title = "ADA Lab website"
-desc = "Static site for Laboratorio ADA at EPN: projects, team and blog."
-chips = ["Astro", "TypeScript", "GitLab CI"]
-url = "https://adalab.epn.edu.ec/"
-link = "live site"
-accent = "#e0893a"
+accent = "#b4bfd3"
 
 # Íconos: `si:` = simple-icons (CC0), `devicon:` = devicon (MIT). El color se cambia solo cuando el
 # oficial se pierde sobre el azul noche (GitHub, pandas, NumPy).
