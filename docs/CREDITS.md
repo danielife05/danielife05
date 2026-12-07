@@ -5,12 +5,12 @@ Todo lo que no es código propio entra por licencias que lo permiten, y queda ac
 | Qué | De dónde | Licencia | Dónde está |
 |---|---|---|---|
 | Tipografía **Martian Mono SemiCondensed** (Regular y Bold) | [evilmartians/mono](https://github.com/evilmartians/mono), © The Martian Mono Project Authors | SIL OFL 1.1 | `scripts/fonts/` (con `OFL.txt`); un subconjunto de glifos va incrustado en cada SVG |
-| Íconos de tecnologías (Python, C, C++, JavaScript, TypeScript, Kotlin, pandas, Hugging Face, Jupyter, FastAPI, React, Astro, MongoDB, PostgreSQL, MySQL, Docker, Linux, Git, GitHub) | [simple-icons](https://github.com/simple-icons/simple-icons) v16.35.0 | CC0 1.0 | `scripts/icons/si/` |
-| Íconos de Java y AWS | [devicon](https://github.com/devicons/devicon) | MIT, © konpa | `scripts/icons/devicon/` |
+| Íconos de tecnologías (Python, C, C++, JavaScript, TypeScript, pandas, scikit-learn, Hugging Face, Jupyter, FastAPI, React, Next.js, Astro, MongoDB, PostgreSQL, MySQL, Docker, Linux, Git, GitHub, GitLab, GitHub Actions) | [simple-icons](https://github.com/simple-icons/simple-icons) v16.35.0 | CC0 1.0 | `scripts/icons/si/` |
+| Íconos de Java, AWS y MATLAB | [devicon](https://github.com/devicons/devicon) (MATLAB: v2.18.0, variante «plain», sin color propio: se pinta con el del perfil) | MIT, © konpa | `scripts/icons/devicon/` |
 | Íconos de línea de los nodos del pipeline y de los logros, y todo el diseño de las piezas | propio | — | `scripts/generate.py` |
 
 Los logotipos son marcas de sus respectivos dueños y se muestran solo para indicar tecnologías que
-uso. Se recolorean (GitHub, pandas, Python, C++, MySQL, PostgreSQL) únicamente para que no se
+uso. Se recolorean (GitHub, pandas, Python, C++, MySQL, PostgreSQL, Next.js y MATLAB) únicamente para que no se
 pierdan sobre el fondo azul noche.
 
 ## Técnicas tomadas de proyectos abiertos (sin copiar su arte)

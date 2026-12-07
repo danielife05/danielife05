@@ -17,8 +17,8 @@
 
 <picture><source media="(max-width: 531px), (min-width: 768px) and (max-width: 819px)" srcset="assets/achievements-m.svg"><source media="(max-width: 767px), (min-width: 820px) and (max-width: 1099px)" srcset="assets/achievements-t.svg"><img src="assets/achievements-d.svg" alt="Highlights: ~40% Less manual work, MINTEL · Power Automate; 168 Degree programmes, Job-market viewer shown to United Nations representatives; 27,369 Survey respondents, Official INEC survey data" width="840"></picture>
 
-<sub>Certifications: Oracle Certified Foundations Associate · Cisco Python Essentials 1 & 2 · Generative AI on AWS · English B1</sub>  
-<sub><i>Certificaciones: Oracle Foundations Associate · Python Essentials 1 y 2 (Cisco) · IA generativa en AWS · inglés B1</i></sub>
+<sub>Certifications: Oracle Certified Foundations Associate · Cisco Python Essentials 1 & 2 · Generative AI on AWS · English B2</sub>  
+<sub><i>Certificaciones: Oracle Foundations Associate · Python Essentials 1 y 2 (Cisco) · IA generativa en AWS · inglés B2</i></sub>
 
 <h3 align="center"><picture><source media="(max-width: 531px), (min-width: 768px) and (max-width: 819px)" srcset="assets/sec-3-m.svg"><source media="(max-width: 767px), (min-width: 820px) and (max-width: 1099px)" srcset="assets/sec-3-t.svg"><img src="assets/sec-3-d.svg" alt="Experience" width="840"></picture></h3>
 
@@ -32,7 +32,7 @@
 
 <h3 align="center"><picture><source media="(max-width: 531px), (min-width: 768px) and (max-width: 819px)" srcset="assets/sec-5-m.svg"><source media="(max-width: 767px), (min-width: 820px) and (max-width: 1099px)" srcset="assets/sec-5-t.svg"><img src="assets/sec-5-d.svg" alt="Toolbox" width="840"></picture></h3>
 
-<picture><source media="(max-width: 531px), (min-width: 768px) and (max-width: 819px)" srcset="assets/skills-m.svg"><source media="(max-width: 767px), (min-width: 820px) and (max-width: 1099px)" srcset="assets/skills-t.svg"><img src="assets/skills-d.svg" alt="Toolbox: Languages: Python, C, C++, Java, JavaScript, TypeScript, Kotlin; Data &amp; ML: pandas, Hugging Face, Jupyter; Web &amp; APIs: FastAPI, React, Astro; Databases: MongoDB, PostgreSQL, MySQL; Infra &amp; tools: Docker, Linux, Git, GitHub, AWS" width="840"></picture>
+<picture><source media="(max-width: 531px), (min-width: 768px) and (max-width: 819px)" srcset="assets/skills-m.svg"><source media="(max-width: 767px), (min-width: 820px) and (max-width: 1099px)" srcset="assets/skills-t.svg"><img src="assets/skills-d.svg" alt="Toolbox: Languages: Python, C, C++, Java, JavaScript, TypeScript, MATLAB; Data &amp; ML: pandas, scikit-learn, Hugging Face, Jupyter; Web &amp; APIs: FastAPI, React, Next.js, Astro; Databases: MongoDB, PostgreSQL, MySQL; Infra &amp; tools: Docker, Linux, Git, GitHub, GitLab, GH Actions, AWS" width="840"></picture>
 
 <h3 align="center"><picture><source media="(max-width: 531px), (min-width: 768px) and (max-width: 819px)" srcset="assets/sec-6-m.svg"><source media="(max-width: 767px), (min-width: 820px) and (max-width: 1099px)" srcset="assets/sec-6-t.svg"><img src="assets/sec-6-d.svg" alt="Public repositories" width="840"></picture></h3>
 
@@ -40,7 +40,7 @@
 
 <h3 align="center"><picture><source media="(max-width: 531px), (min-width: 768px) and (max-width: 819px)" srcset="assets/sec-7-m.svg"><source media="(max-width: 767px), (min-width: 820px) and (max-width: 1099px)" srcset="assets/sec-7-t.svg"><img src="assets/sec-7-d.svg" alt="Contact" width="840"></picture></h3>
 
-<a href="https://www.linkedin.com/in/daniel-flores-esp%C3%ADn-83b648352/"><img src="assets/contact-linkedin.svg" alt="LinkedIn" width="188"></a> <a href="mailto:floresdanielism05@gmail.com"><img src="assets/contact-email.svg" alt="Email" width="188"></a> <a href="https://danielife05.github.io/"><img src="assets/contact-website.svg" alt="Website" width="188"></a>
+<a href="https://www.linkedin.com/in/daniel-flores-esp%C3%ADn-83b648352/"><img src="assets/contact-linkedin.svg" alt="LinkedIn" width="188"></a> <a href="mailto:danismafe05@gmail.com"><img src="assets/contact-email.svg" alt="Email" width="188"></a> <a href="https://danielife05.github.io/"><img src="assets/contact-website.svg" alt="Website" width="188"></a>
 
 <sub>Open to internships and projects · <i>Disponible para pasantías y proyectos</i> — Quito, Ecuador</sub>
 

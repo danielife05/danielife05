@@ -204,7 +204,7 @@ def load_icon(spec: str, color: str | None) -> tuple[str, int]:
         return f"<{tag} {' '.join(attrs)}>{inner}</{tag}>"
 
     body = "".join(walk(c) for c in root if not c.tag.endswith("}title"))
-    if kind == "si":
+    if kind == "si" or (kind == "devicon" and color):
         body = f'<g fill="{color}">{body}</g>'
     return body, int(vb[2])
 

@@ -17,7 +17,7 @@ open_es = "Disponible para pasantías y proyectos"
 location = "Quito, Ecuador"
 
 [contact]
-email = "floresdanielism05@gmail.com"
+email = "danismafe05@gmail.com"
 linkedin = "https://www.linkedin.com/in/daniel-flores-esp%C3%ADn-83b648352/"
 website = "https://danielife05.github.io/"
 
@@ -60,8 +60,8 @@ color = "#a78bfa"
 icon = "eye"
 
 [achievements]
-certs_en = "Certifications: Oracle Certified Foundations Associate · Cisco Python Essentials 1 & 2 · Generative AI on AWS · English B1"
-certs_es = "Certificaciones: Oracle Foundations Associate · Python Essentials 1 y 2 (Cisco) · IA generativa en AWS · inglés B1"
+certs_en = "Certifications: Oracle Certified Foundations Associate · Cisco Python Essentials 1 & 2 · Generative AI on AWS · English B2"
+certs_es = "Certificaciones: Oracle Foundations Associate · Python Essentials 1 y 2 (Cisco) · IA generativa en AWS · inglés B2"
 
 [[achievements.items]]
 big = "~40%"
@@ -203,7 +203,7 @@ items = [
   { label = "Java", icon = "devicon:java" },
   { label = "JavaScript", icon = "si:javascript", color = "#f7df1e" },
   { label = "TypeScript", icon = "si:typescript", color = "#3178c6" },
-  { label = "Kotlin", icon = "si:kotlin", color = "#7f52ff" },
+  { label = "MATLAB", icon = "devicon:matlab", color = "#ee7a3a" },
 ]
 
 [[skills]]
@@ -211,6 +211,7 @@ group = "Data & ML"
 accent = "#a78bfa"
 items = [
   { label = "pandas", icon = "si:pandas", color = "#e70488" },
+  { label = "scikit-learn", icon = "si:scikitlearn", color = "#f7931e" },
   { label = "Hugging Face", icon = "si:huggingface", color = "#ffd21e" },
   { label = "Jupyter", icon = "si:jupyter", color = "#f37626" },
 ]
@@ -221,6 +222,7 @@ accent = "#4ade80"
 items = [
   { label = "FastAPI", icon = "si:fastapi", color = "#009688" },
   { label = "React", icon = "si:react", color = "#61dafb" },
+  { label = "Next.js", icon = "si:nextdotjs", color = "#e6edf3" },
   { label = "Astro", icon = "si:astro", color = "#bc52ee" },
 ]
 
@@ -241,6 +243,8 @@ items = [
   { label = "Linux", icon = "si:linux", color = "#fcc624" },
   { label = "Git", icon = "si:git", color = "#f03c2e" },
   { label = "GitHub", icon = "si:github", color = "#e6edf3" },
+  { label = "GitLab", icon = "si:gitlab", color = "#fc6d26" },
+  { label = "GH Actions", icon = "si:githubactions", color = "#2088ff" },
   { label = "AWS", icon = "devicon:aws" },
 ]
 
